@@ -1,6 +1,6 @@
 Hi there 👋, I'm Mykhailo Ordyntsev
 
-I'm a Software Engineer with 2+ years of commercial experience building and maintaining production backend systems. My work focuses on Java development, REST APIs, event-driven communication, telemetry processing, and database performance optimization.
+I'm a Software Engineer with 3+ years of commercial experience building and maintaining production backend systems. My work focuses on Java development, REST APIs, event-driven communication, telemetry processing, and database performance optimization.
 
 ### Languages
 
